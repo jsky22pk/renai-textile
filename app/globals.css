@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf5ec;
+  --color-maroon: #6b1a2b;
+  --color-maroon-dark: #4d1220;
+  --color-gold: #b8903a;
+  --color-ink: #2b1d1d;
+  --font-serif: Georgia, 'Times New Roman', serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
